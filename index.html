@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Грани | Клуб настольных ролевых игр Тюмень</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #120e1d;
+            --card-bg: #1d172e;
+            --accent-purple: #7b42f6;
+            --accent-light: #a855f7;
+            --text-main: #f3f4f6;
+            --text-muted: #9ca3af;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2a1b4e 0%, #120e1d 100%);
+            padding: 2rem 1rem 4rem;
+            text-align: center;
+            border-bottom: 2px solid var(--accent-purple);
+        }
+
+        .logo-box {
+            display: inline-block;
+            background: var(--accent-purple);
+            width: 60px;
+            height: 60px;
+            transform: rotate(45deg);
+            border-radius: 12px;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 0 20px rgba(123, 66, 246, 0.5);
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--accent-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+
+        .btn {
+            padding: 0.8rem 1.8rem;
+            border-radius: 8px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-purple);
+            color: white;
+            box-shadow: 0 4px 15px rgba(123, 66, 246, 0.4);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-light);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--text-main);
+            border: 2px solid var(--accent-purple);
+        }
+
+        .btn-secondary:hover {
+            background-color: rgba(123, 66, 246, 0.2);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 3rem 1rem;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 2.5rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: var(--accent-purple);
+            margin: 0.5rem auto 0;
+            border-radius: 2px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            padding: 1.8rem;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-purple);
+        }
+
+        .card h3 {
+            color: var(--accent-light);
+            margin-bottom: 0.8rem;
+            font-size: 1.3rem;
+        }
+
+        .contacts-box {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid var(--accent-purple);
+        }
+
+        .address {
+            font-size: 1.2rem;
+            margin: 1rem 0;
+            font-weight: 600;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-box"></div>
+        <h1>ГРАНИ</h1>
+        <p class="subtitle">Игры • НРИ • Ивенты | Тюмень</p>
+        <p>Привет, приключенец! Погрузись в миры настольных ролевых игр вместе с нами.</p>
+        <div class="hero-btns">
+            <!-- Замени ссылки на прямое сообщение в ВК или ТГ -->
+            <a href="https://vk.me/granigames" target="_blank" class="btn btn-primary">Записаться на игру</a>
+            <a href="https://t.me/" target="_blank" class="btn btn-secondary">Наш Telegram</a>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section>
+            <h2 class="section-title">Чем мы занимаемся</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>🎲 Настольные ролевые игры</h3>
+                    <p>Проводим регулярные сессии, ваншоты и длительные кампании. Объясним правила и поможем начать, даже если вы никогда не играли!</p>
+                </div>
+                <div class="card">
+                    <h3>⚔️ D&D 5e и Warhammer</h3>
+                    <p>Самые популярные системы клуба, а также десятки других редких и интереснейших НРИ под руководством опытных мастеров.</p>
+                </div>
+                <div class="card">
+                    <h3>🎨 Покрас миниатюр</h3>
+                    <p>Проводим мастер-классы по покрасу фигур. Научим техникам, поделимся красками и поможем оживить ваших персонажей.</p>
+                </div>
+                <div class="card">
+                    <h3>🏰 ГраниКэмп и Ивенты</h3>
+                    <p>Выездные конвенты за городом, ролевые игры живого действия (РИЖД), праздники и корпоративы для организаций.</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="margin-top: 4rem;">
+            <h2 class="section-title">Как нас найти</h2>
+            <div class="contacts-box">
+                <p>Ждем тебя в гости на игровые сессии и мероприятия!</p>
+                <div class="address">📍 г. Тюмень, ул. Советская 65, корпус 1</div>
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Основная запись и общение проходят в наших социальных сетях:</p>
+                <div class="hero-btns">
+                    <a href="https://vk.ru/granigames" target="_blank" class="btn btn-primary">Группа ВКонтакте</a>
+                    <a href="https://t.me/" target="_blank" class="btn btn-secondary">Сообщество в Telegram</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© Клуб настольно-ролевых игр «Грани» (Тюмень)</p>
+    </footer>
+
+</body>
+</html>
