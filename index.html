@@ -29,10 +29,35 @@
         }
 
         header {
-            background: linear-gradient(135deg, #2a1b4e 0%, #120e1d 100%);
-            padding: 2rem 1rem 4rem;
+            position: relative;
+            background-image: url('hero-bg.png');
+            background-size: cover;
+            background-position: center center;
+            background-repeat: no-repeat;
+            padding: 5rem 1rem 6rem;
             text-align: center;
             border-bottom: 2px solid var(--accent-purple);
+            overflow: hidden;
+        }
+
+        /* Темное затемнение поверх картинки для читаемости текста */
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(180deg, rgba(18, 14, 29, 0.6) 0%, rgba(18, 14, 29, 0.85) 100%);
+            z-index: 1;
+        }
+
+        /* Вывод элементов шапки над затемнением */
+        .header-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            margin: 0 auto;
         }
 
         .logo-box {
@@ -43,21 +68,30 @@
             transform: rotate(45deg);
             border-radius: 12px;
             margin-bottom: 1.5rem;
-            box-shadow: 0 0 20px rgba(123, 66, 246, 0.5);
+            box-shadow: 0 0 25px rgba(123, 66, 246, 0.8);
         }
 
         h1 {
-            font-size: 3rem;
+            font-size: 3.5rem;
             font-weight: 900;
-            letter-spacing: 2px;
+            letter-spacing: 3px;
             text-transform: uppercase;
             margin-bottom: 0.5rem;
+            text-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
         }
 
         .subtitle {
-            font-size: 1.2rem;
+            font-size: 1.25rem;
             color: var(--accent-light);
             margin-bottom: 1.5rem;
+            font-weight: 600;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+        }
+
+        .hero-desc {
+            font-size: 1.1rem;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+            margin-bottom: 1rem;
         }
 
         .hero-btns {
@@ -65,11 +99,11 @@
             gap: 1rem;
             justify-content: center;
             flex-wrap: wrap;
-            margin-top: 1rem;
+            margin-top: 1.5rem;
         }
 
         .btn {
-            padding: 0.8rem 1.8rem;
+            padding: 0.9rem 2rem;
             border-radius: 8px;
             font-weight: 700;
             text-decoration: none;
@@ -80,28 +114,31 @@
         .btn-primary {
             background-color: var(--accent-purple);
             color: white;
-            box-shadow: 0 4px 15px rgba(123, 66, 246, 0.4);
+            box-shadow: 0 4px 15px rgba(123, 66, 246, 0.5);
         }
 
         .btn-primary:hover {
             background-color: var(--accent-light);
             transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(168, 85, 247, 0.6);
         }
 
         .btn-secondary {
-            background-color: transparent;
+            background-color: rgba(18, 14, 29, 0.6);
             color: var(--text-main);
             border: 2px solid var(--accent-purple);
+            backdrop-filter: blur(4px);
         }
 
         .btn-secondary:hover {
-            background-color: rgba(123, 66, 246, 0.2);
+            background-color: rgba(123, 66, 246, 0.4);
+            transform: translateY(-2px);
         }
 
         .container {
             max-width: 1100px;
             margin: 0 auto;
-            padding: 3rem 1rem;
+            padding: 4rem 1rem;
         }
 
         .section-title {
@@ -172,14 +209,15 @@
 <body>
 
     <header>
-        <div class="logo-box"></div>
-        <h1>ГРАНИ</h1>
-        <p class="subtitle">Игры • НРИ • Ивенты | Тюмень</p>
-        <p>Привет, приключенец! Погрузись в миры настольных ролевых игр вместе с нами.</p>
-        <div class="hero-btns">
-            <!-- Замени ссылки на прямое сообщение в ВК или ТГ -->
-            <a href="https://vk.me/granigames" target="_blank" class="btn btn-primary">Записаться на игру</a>
-            <a href="https://t.me/" target="_blank" class="btn btn-secondary">Наш Telegram</a>
+        <div class="header-content">
+            <div class="logo-box"></div>
+            <h1>ГРАНИ</h1>
+            <p class="subtitle">Игры • НРИ • Ивенты | Тюмень</p>
+            <p class="hero-desc">Привет, приключенец! Погрузись в миры настольных ролевых игр вместе с нами.</p>
+            <div class="hero-btns">
+                <a href="https://vk.me/granigames" target="_blank" class="btn btn-primary">Записаться на игру</a>
+                <a href="https://t.me/" target="_blank" class="btn btn-secondary">Наш Telegram</a>
+            </div>
         </div>
     </header>
 
